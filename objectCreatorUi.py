@@ -80,7 +80,6 @@ class ObjectCreatorDialog(QtWidgets.QDialog):
 			self.object_listWidget.addItem(item)
 			
 	def clickToCreate(self):
-		print('its working')
 		name = self.name_lineEdit.text()
 		selectedObj = self.object_listWidget.currentItem().text()
 		objutil.createSelectedObject(name,selectedObj)
